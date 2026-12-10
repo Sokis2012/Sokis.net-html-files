@@ -1,0 +1,3 @@
+# Sokis.net-html-files
+HTML files from Sokis.net
+# DO NOT REDISTRIBUTE, HOST OR USE THESE FILES WITHOUT PERMISSION!
